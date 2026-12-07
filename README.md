@@ -32,8 +32,7 @@ em `config/navigation.ts`.
 
 </div>
 
-Todo PR para a `master` ganha uma prévia na Vercel. O merge na `master`
-publica em produção. Os segredos da Vercel ficam nos secrets do
-repositório.
+A Vercel publica pela integração com o GitHub: todo PR ganha uma prévia e
+o merge na `master` publica em produção.
 
 Next.js, Tailwind CSS e componentes shadcn/ui.
